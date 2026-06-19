@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% block title %}About Space — GalaxyX{% endblock %}
+
+{% block content %}
+
+<div class="page-hero">
+    <div class="container">
+        <span class="section-label">Knowledge Base</span>
+        <h1 class="page-hero-title">About <span style="color:var(--cyan)">Space</span></h1>
+        <p class="page-hero-sub">From swirling galaxies to invisible black holes — understanding the universe we live in.</p>
+    </div>
+</div>
+
+<!-- INTRO -->
+<section>
+    <div class="container">
+        <div class="about-intro-grid">
+            <div class="about-intro-text fade-up">
+                <h2>What is the Universe?</h2>
+                <p>The universe is everything — all matter, energy, space, and time. It spans at least <strong>93 billion light-years</strong> in diameter and contains an estimated <strong>two trillion galaxies</strong>, each holding hundreds of billions of stars.</p>
+                <p>Born in the <strong>Big Bang approximately 13.8 billion years ago</strong>, the universe began as an infinitely hot, dense singularity and has been expanding ever since. Today, that expansion is accelerating, driven by the mysterious force known as dark energy.</p>
+                <p>Space is not empty — it is filled with electromagnetic radiation, cosmic rays, dark matter, and the faint afterglow of the Big Bang known as the <strong>Cosmic Microwave Background</strong>.</p>
+                <a href="{{ url_for('missions') }}" class="btn btn-outline" style="margin-top:1rem;">View Missions ›</a>
+            </div>
+            <div class="about-visual fade-up-2">
+                <div class="cosmos-diagram">
+                    <div class="cosmos-ring"><div class="cosmos-planet"></div></div>
+                    <div class="cosmos-ring"><div class="cosmos-planet"></div></div>
+                    <div class="cosmos-ring"><div class="cosmos-planet"></div></div>
+                    <div class="cosmos-center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TOPIC CARDS -->
+<section style="padding-top:0;">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Key Topics</span>
+            <h2 class="section-title">Wonders of the <span>Cosmos</span></h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="topic-cards">
+            <div class="card topic-card">
+                <span class="topic-badge">DEEP SPACE</span>
+                <h3>🌌 Galaxies</h3>
+                <p>Galaxies are vast systems of stars, gas, dust, and dark matter bound together by gravity. Our home galaxy, the <strong>Milky Way</strong>, is a barred spiral galaxy containing over 200 billion stars and spanning 100,000 light-years. Galaxies come in spiral, elliptical, and irregular shapes, and often interact or merge with each other over billions of years.</p>
+            </div>
+            <div class="card topic-card">
+                <span class="topic-badge">SOLAR SYSTEM</span>
+                <h3>🪐 Planets</h3>
+                <p>Planets are large spherical bodies orbiting a star. Our solar system contains 8 planets — rocky inner worlds and gas or ice giants in the outer reaches. Beyond our system, over <strong>5,500 exoplanets</strong> have been confirmed. Some orbit within habitable zones where liquid water could exist, making them candidates in the search for life.</p>
+            </div>
+            <div class="card topic-card">
+                <span class="topic-badge">EXTREME PHYSICS</span>
+                <h3>⚫ Black Holes</h3>
+                <p>Black holes form when massive stars collapse under their own gravity. Their gravitational pull is so extreme that not even light can escape beyond the <strong>event horizon</strong>. Supermassive black holes, millions to billions of times the mass of the Sun, lurk at the centers of most large galaxies — including our own Milky Way's <em>Sagittarius A*</em>.</p>
+            </div>
+            <div class="card topic-card">
+                <span class="topic-badge">STELLAR SCIENCE</span>
+                <h3>⭐ Stars</h3>
+                <p>Stars are enormous balls of plasma held together by gravity and powered by <strong>nuclear fusion</strong>, converting hydrogen into helium in their cores. They are born in nebulae, live for millions to billions of years, and die as white dwarfs, neutron stars, or black holes. Our Sun is a mid-sized G-type star, about 4.6 billion years old with another 5 billion to go.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HISTORY TIMELINE -->
+<section style="background: rgba(8,17,31,0.5); padding: 5rem 0;">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Human Achievement</span>
+            <h2 class="section-title">History of <span>Space Exploration</span></h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-year">1957</div>
+                <h3>Sputnik 1 — First Satellite</h3>
+                <p>The Soviet Union launches Sputnik 1, the world's first artificial satellite, marking the dawn of the Space Age and igniting the Space Race between superpowers.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1961</div>
+                <h3>Yuri Gagarin — First Human in Space</h3>
+                <p>Soviet cosmonaut Yuri Gagarin becomes the first human to travel into outer space aboard Vostok 1, completing a single orbit around Earth in 108 minutes.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1969</div>
+                <h3>Apollo 11 — Moon Landing</h3>
+                <p>NASA astronauts Neil Armstrong and Buzz Aldrin become the first humans to walk on the Moon, while Michael Collins orbited above. Armstrong's words echoed across Earth: "One giant leap for mankind."</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">1990</div>
+                <h3>Hubble Space Telescope Launched</h3>
+                <p>The Hubble Space Telescope opens humanity's eyes to the deep universe — capturing images of distant galaxies, nebulae, and cosmic events with unprecedented clarity.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2004</div>
+                <h3>Mars Rovers — Spirit & Opportunity</h3>
+                <p>NASA's twin rovers land on Mars, transforming our understanding of the Red Planet's geology, ancient water history, and potential for past life.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2021</div>
+                <h3>James Webb Space Telescope</h3>
+                <p>Launched on Christmas Day 2021, the JWST becomes the most powerful space telescope ever built, capable of observing the first galaxies that formed after the Big Bang.</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2025+</div>
+                <h3>Artemis & Mars Missions</h3>
+                <p>NASA's Artemis program aims to return humans to the Moon as a stepping stone to Mars. Private companies like SpaceX, Blue Origin, and others are accelerating the commercialization of space travel.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

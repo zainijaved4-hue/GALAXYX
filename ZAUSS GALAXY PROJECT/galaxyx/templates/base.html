@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}GalaxyX — Space Exploration{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Exo+2:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+<!-- STAR FIELD (CSS only) -->
+<div class="starfield" aria-hidden="true">
+    <div class="stars s1"></div>
+    <div class="stars s2"></div>
+    <div class="stars s3"></div>
+    <div class="nebula-bg"></div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+    <a href="{{ url_for('home') }}" class="nav-logo">
+        <span class="logo-icon">✦</span> GALAXY<span class="accent">X</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+    <label for="nav-toggle" class="nav-hamburger">
+        <span></span><span></span><span></span>
+    </label>
+    <ul class="nav-links">
+        <li><a href="{{ url_for('home') }}" class="{% if active=='home' %}active{% endif %}">Home</a></li>
+        <li><a href="{{ url_for('about') }}" class="{% if active=='about' %}active{% endif %}">About Space</a></li>
+        <li><a href="{{ url_for('missions') }}" class="{% if active=='missions' %}active{% endif %}">Missions</a></li>
+        <li><a href="{{ url_for('planets') }}" class="{% if active=='planets' %}active{% endif %}">Planets</a></li>
+        <li><a href="{{ url_for('contact') }}" class="nav-cta {% if active=='contact' %}active{% endif %}">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- PAGE CONTENT -->
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="logo-icon">✦</span> GALAXY<span class="accent">X</span>
+            <p>Exploring the cosmos, one light-year at a time.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Navigation</h4>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('about') }}">About Space</a>
+            <a href="{{ url_for('missions') }}">Missions</a>
+            <a href="{{ url_for('planets') }}">Planets</a>
+            <a href="{{ url_for('contact') }}">Contact</a>
+        </div>
+        <div class="footer-social">
+            <h4>Follow the Mission</h4>
+            <div class="social-icons">
+                <a href="#" class="social-btn" title="Twitter/X">𝕏</a>
+                <a href="#" class="social-btn" title="Instagram">◎</a>
+                <a href="#" class="social-btn" title="YouTube">▶</a>
+                <a href="#" class="social-btn" title="LinkedIn">in</a>
+                <a href="#" class="social-btn" title="Reddit">◉</a>
+            </div>
+            <p class="footer-tagline">NASA · ESA · SpaceX · Artemis</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 GalaxyX Space Exploration. All rights reserved across the known universe.</p>
+    </div>
+</footer>
+
+</body>
+</html>

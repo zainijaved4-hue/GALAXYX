@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}Planets — GalaxyX{% endblock %}
+
+{% block content %}
+
+<div class="page-hero">
+    <div class="container">
+        <span class="section-label">Solar System</span>
+        <h1 class="page-hero-title">The <span style="color:var(--cyan)">Planets</span></h1>
+        <p class="page-hero-sub">Eight worlds, each unique — from scorching rock to frozen giant. Explore every planet in our solar system.</p>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+        <div class="planets-grid">
+            {% for planet in planets %}
+            <div class="card planet-card">
+                <div class="planet-orb-wrap">
+                    <div class="planet-orb" style="
+                        background: radial-gradient(circle at 35% 35%, {{ planet.color }}, {{ planet.color }}88 50%, {{ planet.color }}33);
+                        box-shadow: 0 0 20px {{ planet.color }}44, inset -8px -8px 20px rgba(0,0,0,0.5);
+                        animation-delay: {{ loop.index0 * 0.4 }}s;
+                    "></div>
+                    <div>
+                        <div class="planet-name">{{ planet.name }}</div>
+                        <div class="planet-num">Planet #{{ loop.index }} · {{ planet.moons }} Moon{% if planet.moons != 1 %}s{% endif %}</div>
+                    </div>
+                </div>
+                <div class="planet-fact">{{ planet.fact }}</div>
+                <div class="planet-data">
+                    <div class="pdata">
+                        <div class="pdata-label">Distance from Sun</div>
+                        <div class="pdata-val">{{ planet.distance }}</div>
+                    </div>
+                    <div class="pdata">
+                        <div class="pdata-label">Temperature</div>
+                        <div class="pdata-val">{{ planet.temp }}</div>
+                    </div>
+                    <div class="pdata">
+                        <div class="pdata-label">Size</div>
+                        <div class="pdata-val">{{ planet.size }}</div>
+                    </div>
+                    <div class="pdata">
+                        <div class="pdata-label">Moons</div>
+                        <div class="pdata-val">{{ planet.moons }}</div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- FUN FACTS STRIP -->
+<section style="padding: 3rem 0 5rem;">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Did You Know?</span>
+            <h2 class="section-title">Solar System <span>Fast Facts</span></h2>
+            <div class="section-divider"></div>
+        </div>
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:1rem;">
+            <div class="card" style="padding:1.5rem; text-align:center;">
+                <div style="font-size:2rem; margin-bottom:0.8rem;">☀️</div>
+                <div style="font-family:var(--font-display); color:var(--gold); font-size:1.4rem; font-weight:800;">99.86%</div>
+                <div style="color:var(--grey); font-size:0.85rem; margin-top:0.4rem;">of the solar system's mass is the Sun</div>
+            </div>
+            <div class="card" style="padding:1.5rem; text-align:center;">
+                <div style="font-size:2rem; margin-bottom:0.8rem;">🪐</div>
+                <div style="font-family:var(--font-display); color:var(--cyan); font-size:1.4rem; font-weight:800;">1,321</div>
+                <div style="color:var(--grey); font-size:0.85rem; margin-top:0.4rem;">Earths can fit inside Jupiter</div>
+            </div>
+            <div class="card" style="padding:1.5rem; text-align:center;">
+                <div style="font-size:2rem; margin-bottom:0.8rem;">💨</div>
+                <div style="font-family:var(--font-display); color:var(--cyan); font-size:1.4rem; font-weight:800;">2,100 km/h</div>
+                <div style="color:var(--grey); font-size:0.85rem; margin-top:0.4rem;">Wind speed on Neptune — fastest in the solar system</div>
+            </div>
+            <div class="card" style="padding:1.5rem; text-align:center;">
+                <div style="font-size:2rem; margin-bottom:0.8rem;">🌋</div>
+                <div style="font-family:var(--font-display); color:var(--gold); font-size:1.4rem; font-weight:800;">21.9 km</div>
+                <div style="color:var(--grey); font-size:0.85rem; margin-top:0.4rem;">Height of Olympus Mons on Mars — tallest volcano anywhere</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

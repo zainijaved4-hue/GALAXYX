@@ -1,0 +1,239 @@
+{% extends "base.html" %}
+{% block title %}Missions — GalaxyX{% endblock %}
+
+{% block content %}
+
+<div class="page-hero">
+    <div class="container">
+        <span class="section-label">Human Achievement</span>
+        <h1 class="page-hero-title">Space <span style="color:var(--cyan)">Missions</span></h1>
+        <p class="page-hero-sub">Tracking humanity's greatest voyages — past, present, and future.</p>
+    </div>
+</div>
+
+<section>
+    <div class="container">
+
+        <!-- APOLLO -->
+        <div class="section-header">
+            <span class="section-label">1961 – 1972</span>
+            <h2 class="section-title">The <span>Apollo</span> Program</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="missions-grid" style="margin-bottom:5rem;">
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label completed">✓ Completed</span>
+                    <span class="mission-era">July 1969</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">🌕</div>
+                    <h3>Apollo 11</h3>
+                    <p>The mission that changed everything. Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon on July 20, 1969. Over 600 million people watched on TV as Armstrong took "one giant leap for mankind."</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Crew</div><div class="mstat-val">Armstrong, Aldrin, Collins</div></div>
+                        <div class="mstat"><div class="mstat-label">Duration</div><div class="mstat-val">8 days, 3 hrs</div></div>
+                        <div class="mstat"><div class="mstat-label">Distance</div><div class="mstat-val">384,400 km</div></div>
+                        <div class="mstat"><div class="mstat-label">Samples</div><div class="mstat-val">21.5 kg of rock</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label completed">✓ Completed</span>
+                    <span class="mission-era">April 1970</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">⚠️</div>
+                    <h3>Apollo 13</h3>
+                    <p>"Houston, we have a problem." An oxygen tank explosion 56 hours into the mission forced NASA to abort the lunar landing. The crew used the lunar module as a lifeboat and safely returned to Earth — a triumph of improvisation and teamwork.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Crew</div><div class="mstat-val">Lovell, Swigert, Haise</div></div>
+                        <div class="mstat"><div class="mstat-label">Duration</div><div class="mstat-val">5 days, 22 hrs</div></div>
+                        <div class="mstat"><div class="mstat-label">Outcome</div><div class="mstat-val">Successful abort</div></div>
+                        <div class="mstat"><div class="mstat-label">Landing</div><div class="mstat-val">Aborted</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label completed">✓ Completed</span>
+                    <span class="mission-era">Dec 1972</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">🧪</div>
+                    <h3>Apollo 17</h3>
+                    <p>The final Apollo mission and the last time humans walked on the Moon. Commander Gene Cernan and geologist Harrison Schmitt spent over 22 hours on the lunar surface, collecting the most scientific samples of any Apollo mission.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Crew</div><div class="mstat-val">Cernan, Schmitt, Evans</div></div>
+                        <div class="mstat"><div class="mstat-label">EVA Time</div><div class="mstat-val">22 hrs 4 mins</div></div>
+                        <div class="mstat"><div class="mstat-label">Samples</div><div class="mstat-val">110.5 kg</div></div>
+                        <div class="mstat"><div class="mstat-label">Last on Moon</div><div class="mstat-val">Dec 14, 1972</div></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MARS ROVERS -->
+        <div class="section-header">
+            <span class="section-label">2004 – Present</span>
+            <h2 class="section-title">Mars <span>Rovers</span></h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="missions-grid" style="margin-bottom:5rem;">
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label completed">✓ Completed</span>
+                    <span class="mission-era">2004 – 2018</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">🤖</div>
+                    <h3>Opportunity Rover</h3>
+                    <p>Designed for a 90-day mission, Opportunity operated for an astonishing 14+ years. It confirmed Mars once had liquid water and drove over 45 km across the Martian surface before going silent in a dust storm in 2018.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Mission Life</div><div class="mstat-val">14 years 136 days</div></div>
+                        <div class="mstat"><div class="mstat-label">Distance</div><div class="mstat-val">45.16 km</div></div>
+                        <div class="mstat"><div class="mstat-label">Photos</div><div class="mstat-val">217,594</div></div>
+                        <div class="mstat"><div class="mstat-label">Landing Site</div><div class="mstat-val">Meridiani Planum</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label active">▶ Active</span>
+                    <span class="mission-era">2021 – Present</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">🔴</div>
+                    <h3>Perseverance Rover</h3>
+                    <p>NASA's most advanced Mars rover landed in Jezero Crater in February 2021. Perseverance is searching for signs of ancient microbial life, collecting rock core samples for future return to Earth, and carried the Ingenuity helicopter — the first powered aircraft on another planet.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Landing</div><div class="mstat-val">Feb 18, 2021</div></div>
+                        <div class="mstat"><div class="mstat-label">Mass</div><div class="mstat-val">1,025 kg</div></div>
+                        <div class="mstat"><div class="mstat-label">Samples</div><div class="mstat-val">Ongoing collection</div></div>
+                        <div class="mstat"><div class="mstat-label">Companion</div><div class="mstat-val">Ingenuity Heli.</div></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ARTEMIS -->
+        <div class="section-header">
+            <span class="section-label">2022 – 2027</span>
+            <h2 class="section-title">Artemis <span>Program</span></h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="missions-grid" style="margin-bottom:5rem;">
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label completed">✓ Completed</span>
+                    <span class="mission-era">Nov 2022</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">🚀</div>
+                    <h3>Artemis I</h3>
+                    <p>An uncrewed test flight of NASA's Space Launch System and Orion capsule. Orion flew beyond the Moon and returned safely to Earth, validating the systems needed to carry humans back to the lunar surface.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Launch</div><div class="mstat-val">Nov 16, 2022</div></div>
+                        <div class="mstat"><div class="mstat-label">Duration</div><div class="mstat-val">25.5 days</div></div>
+                        <div class="mstat"><div class="mstat-label">Max Distance</div><div class="mstat-val">450,000 km</div></div>
+                        <div class="mstat"><div class="mstat-label">Crew</div><div class="mstat-val">Uncrewed</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label upcoming">◎ Upcoming</span>
+                    <span class="mission-era">2025 – 2026</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">👩‍🚀</div>
+                    <h3>Artemis III</h3>
+                    <p>The crewed lunar landing mission. Artemis III will land the first woman and the next man on the Moon near the lunar south pole — a region believed to contain water ice that could support future long-duration missions and eventual Mars exploration.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Goal</div><div class="mstat-val">Crewed Moon Landing</div></div>
+                        <div class="mstat"><div class="mstat-label">Location</div><div class="mstat-val">Lunar South Pole</div></div>
+                        <div class="mstat"><div class="mstat-label">Lander</div><div class="mstat-val">SpaceX Starship HLS</div></div>
+                        <div class="mstat"><div class="mstat-label">Status</div><div class="mstat-val">In preparation</div></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FUTURE MISSIONS -->
+        <div class="section-header">
+            <span class="section-label">2030 and Beyond</span>
+            <h2 class="section-title">Future <span>Missions</span></h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="missions-grid">
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label upcoming">◎ Planned</span>
+                    <span class="mission-era">2030s</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">🔴</div>
+                    <h3>Crewed Mars Mission</h3>
+                    <p>NASA and SpaceX are working toward sending humans to Mars within the 2030s. A crewed Mars mission would require a 7-month voyage each way, surface habitation, and in-situ resource utilization to generate food, water, and fuel on Mars.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Travel Time</div><div class="mstat-val">~7 months</div></div>
+                        <div class="mstat"><div class="mstat-label">Vehicle</div><div class="mstat-val">SpaceX Starship</div></div>
+                        <div class="mstat"><div class="mstat-label">Distance</div><div class="mstat-val">~225M km</div></div>
+                        <div class="mstat"><div class="mstat-label">Target</div><div class="mstat-val">2030s</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label upcoming">◎ Planned</span>
+                    <span class="mission-era">2030s</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">🌊</div>
+                    <h3>Europa Clipper</h3>
+                    <p>Launched in 2024, Europa Clipper will perform close flybys of Jupiter's moon Europa to investigate whether the subsurface ocean beneath its icy crust could harbor conditions suitable for life — making it one of the most exciting astrobiology missions ever attempted.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Target</div><div class="mstat-val">Europa (Jupiter Moon)</div></div>
+                        <div class="mstat"><div class="mstat-label">Arrival</div><div class="mstat-val">~2030</div></div>
+                        <div class="mstat"><div class="mstat-label">Flybys</div><div class="mstat-val">50+ planned</div></div>
+                        <div class="mstat"><div class="mstat-label">Goal</div><div class="mstat-val">Search for habitability</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mission-card">
+                <div class="mission-header">
+                    <span class="mission-label upcoming">◎ Concept</span>
+                    <span class="mission-era">2040s+</span>
+                </div>
+                <div class="mission-body">
+                    <div class="mission-icon">⭐</div>
+                    <h3>Interstellar Probe</h3>
+                    <p>Scientists are studying concepts for an interstellar probe to travel beyond the heliosphere and into the space between the stars. A mission to our nearest star system, Alpha Centauri, would take tens of thousands of years with current technology — but laser-sail concepts like Breakthrough Starshot aim to change that.</p>
+                    <div class="mission-stats">
+                        <div class="mstat"><div class="mstat-label">Target</div><div class="mstat-val">Alpha Centauri</div></div>
+                        <div class="mstat"><div class="mstat-label">Distance</div><div class="mstat-val">4.24 light-years</div></div>
+                        <div class="mstat"><div class="mstat-label">Concept</div><div class="mstat-val">Laser sail nanocraft</div></div>
+                        <div class="mstat"><div class="mstat-label">Speed Goal</div><div class="mstat-val">20% speed of light</div></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

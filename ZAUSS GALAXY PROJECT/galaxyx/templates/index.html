@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% block title %}GalaxyX — Explore the Universe{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit-ring"><div class="orbit-dot"></div></div>
+        <div class="orbit-ring"><div class="orbit-dot"></div></div>
+        <div class="orbit-ring"><div class="orbit-dot"></div></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-tag">✦ Est. 1969 · Beyond the Horizon</div>
+        <h1 class="hero-title">
+            <span class="line1">Explore the</span>
+            <span class="line2">Universe</span>
+        </h1>
+        <p class="hero-sub">
+            From the fiery birth of stars to the silent edge of the observable cosmos —
+            GalaxyX is your portal to the infinite frontier of space exploration.
+        </p>
+        <div class="hero-actions">
+            <a href="{{ url_for('missions') }}" class="btn btn-primary">⚡ View Missions</a>
+            <a href="{{ url_for('about') }}" class="btn btn-outline">◎ Learn More</a>
+        </div>
+    </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+    <div class="stat-item">
+        <span class="stat-num">13.8B</span>
+        <span class="stat-label">Age of Universe (Years)</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num">2T+</span>
+        <span class="stat-label">Galaxies Estimated</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num">570+</span>
+        <span class="stat-label">Humans in Space</span>
+    </div>
+    <div class="stat-item">
+        <span class="stat-num">299,792</span>
+        <span class="stat-label">Speed of Light (km/s)</span>
+    </div>
+</div>
+
+<!-- FEATURES -->
+<section style="padding: 5rem 0;">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">What We Cover</span>
+            <h2 class="section-title">Discover the <span>Cosmos</span></h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="features-grid">
+            <div class="card feature-card">
+                <span class="feature-icon">🪐</span>
+                <h3>Planets & Worlds</h3>
+                <p>Explore all 8 planets of our solar system — their atmospheres, distances, temperatures, and extraordinary facts.</p>
+            </div>
+            <div class="card feature-card">
+                <span class="feature-icon">🚀</span>
+                <h3>Space Missions</h3>
+                <p>From Apollo 11 to the Artemis Program — trace humanity's greatest journeys beyond Earth's atmosphere.</p>
+            </div>
+            <div class="card feature-card">
+                <span class="feature-icon">🌌</span>
+                <h3>Deep Space</h3>
+                <p>Peer into nebulae, galaxies, and black holes. Witness the raw, breathtaking power of the universe's largest structures.</p>
+            </div>
+            <div class="card feature-card">
+                <span class="feature-icon">🔭</span>
+                <h3>Space Science</h3>
+                <p>Understand the physics of spacetime, the life cycles of stars, and the forces that shape everything we observe.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BANNER -->
+<section style="padding: 4rem 0;">
+    <div class="container">
+        <div class="card" style="text-align:center; padding: 4rem 2rem; background: linear-gradient(135deg, rgba(0,80,160,0.3), rgba(80,0,120,0.2)); border-color: rgba(0,200,255,0.25);">
+            <span class="section-label">Ready to Launch?</span>
+            <h2 class="section-title" style="margin-bottom:1rem;">Join the <span>Exploration</span></h2>
+            <p style="color: var(--grey); max-width: 500px; margin: 0 auto 2rem;">
+                Learn about the science, explore the planets, and track humanity's journey to the stars.
+            </p>
+            <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+                <a href="{{ url_for('contact') }}" class="btn btn-outline">✉ Get in Touch</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
