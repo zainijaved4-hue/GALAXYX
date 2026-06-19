@@ -12,7 +12,6 @@ A fully static Flask website for space exploration with CSS-only animations.
 - **About Space** (`/about`) — Galaxies, planets, black holes, stars + exploration history timeline
 - **Missions** (`/missions`) — Apollo, Mars Rovers, Artemis Program, Future missions
 - **Planets** (`/planets`) — All 8 planets with distance, temperature, moons, and facts
-- **Gallery** (`/gallery`) — Space images with Wikimedia-sourced NASA/ESA photos
 - **Contact** (`/contact`) — Contact form with Flask flash messages, social icons
 
 ## Setup & Run
@@ -36,8 +35,6 @@ A fully static Flask website for space exploration with CSS-only animations.
 - Fully responsive (mobile-first)
 - CSS-only star field animations (3 parallax layers + nebula gradients)
 - CSS-only orbit ring animations on home hero
-- CSS-only hamburger menu for mobile
 - Dark space aesthetic with cyan/gold accent palette
 - Flask flash messages for contact form feedback
 - Planet cards with CSS floating animations
-- No JavaScript required
